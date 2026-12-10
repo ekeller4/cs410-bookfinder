@@ -1,0 +1,3 @@
+# Core search/evaluation needs no packages (standard library only).
+# Only needed for the optional web UI (app.py):
+streamlit>=1.30
